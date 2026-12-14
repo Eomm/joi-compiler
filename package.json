@@ -34,6 +34,6 @@
   },
   "dependencies": {
     "joi": "^18.0.0",
-    "process-warning": "^5.0.0"
+    "process-warning": "^6.0.0"
   }
 }
